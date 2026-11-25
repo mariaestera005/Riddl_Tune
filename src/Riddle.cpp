@@ -6,8 +6,6 @@
 #include <iomanip>
 #include <random>
 #include <stdexcept>
-
-// cppcheck-suppress missingInclude
 #include "json.hpp"
 
 namespace {
