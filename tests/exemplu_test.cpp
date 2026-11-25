@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 
+=======
+>>>>>>> f4e46124e252c1cc2075e4ecfd2ebb199f7e7b8d
 #undef NDEBUG
 #include <cassert>
 #include <vector>
